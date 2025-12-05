@@ -1,0 +1,219 @@
+{
+  "Global": {
+    "By Material Type": {},
+    "By Product Category": {},
+    "By Installation Method": {},
+    "By End Use": {
+      "Commercial": {
+        "Hospitality": {},
+        "Healthcare": {},
+        "Corporate Offices": {},
+        "Recreational & Fitness": {},
+        "Other (Public Infrastructure, etc.)": {}
+      }
+    },
+    "By Price Positioning": {},
+    "By Distribution Channel": {
+      "Offline": {
+        "Distributors & Wholesalers": {},
+        "Retail Store": {
+          "Home Improvement Stores": {},
+          "Specialty Bathroom & Sanitaryware Stores": {},
+          "Building Material Stores": {},
+          "Others (Hardware & Renovation Stores, etc.)": {}
+        }
+      },
+      "Online": {
+        "Third-Party Company E-Commerce platforms": {},
+        "Company Own Website": {}
+      }
+    },
+    "By Region": {}
+  },
+  "North America": {
+    "By Material Type": {},
+    "By Product Category": {},
+    "By Installation Method": {},
+    "By End Use": {
+      "Commercial": {
+        "Hospitality": {},
+        "Healthcare": {},
+        "Corporate Offices": {},
+        "Recreational & Fitness": {},
+        "Other (Public Infrastructure, etc.)": {}
+      }
+    },
+    "By Price Positioning": {},
+    "By Distribution Channel": {
+      "Offline": {
+        "Distributors & Wholesalers": {},
+        "Retail Store": {
+          "Home Improvement Stores": {},
+          "Specialty Bathroom & Sanitaryware Stores": {},
+          "Building Material Stores": {},
+          "Others (Hardware & Renovation Stores, etc.)": {}
+        }
+      },
+      "Online": {
+        "Third-Party Company E-Commerce platforms": {},
+        "Company Own Website": {}
+      }
+    },
+    "By Region": {}
+  },
+  "Europe": {
+    "By Material Type": {},
+    "By Product Category": {},
+    "By Installation Method": {},
+    "By End Use": {
+      "Commercial": {
+        "Hospitality": {},
+        "Healthcare": {},
+        "Corporate Offices": {},
+        "Recreational & Fitness": {},
+        "Other (Public Infrastructure, etc.)": {}
+      }
+    },
+    "By Price Positioning": {},
+    "By Distribution Channel": {
+      "Offline": {
+        "Distributors & Wholesalers": {},
+        "Retail Store": {
+          "Home Improvement Stores": {},
+          "Specialty Bathroom & Sanitaryware Stores": {},
+          "Building Material Stores": {},
+          "Others (Hardware & Renovation Stores, etc.)": {}
+        }
+      },
+      "Online": {
+        "Third-Party Company E-Commerce platforms": {},
+        "Company Own Website": {}
+      }
+    },
+    "By Region": {}
+  },
+  "Asia Pacific": {
+    "By Material Type": {},
+    "By Product Category": {},
+    "By Installation Method": {},
+    "By End Use": {
+      "Commercial": {
+        "Hospitality": {},
+        "Healthcare": {},
+        "Corporate Offices": {},
+        "Recreational & Fitness": {},
+        "Other (Public Infrastructure, etc.)": {}
+      }
+    },
+    "By Price Positioning": {},
+    "By Distribution Channel": {
+      "Offline": {
+        "Distributors & Wholesalers": {},
+        "Retail Store": {
+          "Home Improvement Stores": {},
+          "Specialty Bathroom & Sanitaryware Stores": {},
+          "Building Material Stores": {},
+          "Others (Hardware & Renovation Stores, etc.)": {}
+        }
+      },
+      "Online": {
+        "Third-Party Company E-Commerce platforms": {},
+        "Company Own Website": {}
+      }
+    },
+    "By Region": {}
+  },
+  "Latin America": {
+    "By Material Type": {},
+    "By Product Category": {},
+    "By Installation Method": {},
+    "By End Use": {
+      "Commercial": {
+        "Hospitality": {},
+        "Healthcare": {},
+        "Corporate Offices": {},
+        "Recreational & Fitness": {},
+        "Other (Public Infrastructure, etc.)": {}
+      }
+    },
+    "By Price Positioning": {},
+    "By Distribution Channel": {
+      "Offline": {
+        "Distributors & Wholesalers": {},
+        "Retail Store": {
+          "Home Improvement Stores": {},
+          "Specialty Bathroom & Sanitaryware Stores": {},
+          "Building Material Stores": {},
+          "Others (Hardware & Renovation Stores, etc.)": {}
+        }
+      },
+      "Online": {
+        "Third-Party Company E-Commerce platforms": {},
+        "Company Own Website": {}
+      }
+    },
+    "By Region": {}
+  },
+  "Middle East": {
+    "By Material Type": {},
+    "By Product Category": {},
+    "By Installation Method": {},
+    "By End Use": {
+      "Commercial": {
+        "Hospitality": {},
+        "Healthcare": {},
+        "Corporate Offices": {},
+        "Recreational & Fitness": {},
+        "Other (Public Infrastructure, etc.)": {}
+      }
+    },
+    "By Price Positioning": {},
+    "By Distribution Channel": {
+      "Offline": {
+        "Distributors & Wholesalers": {},
+        "Retail Store": {
+          "Home Improvement Stores": {},
+          "Specialty Bathroom & Sanitaryware Stores": {},
+          "Building Material Stores": {},
+          "Others (Hardware & Renovation Stores, etc.)": {}
+        }
+      },
+      "Online": {
+        "Third-Party Company E-Commerce platforms": {},
+        "Company Own Website": {}
+      }
+    },
+    "By Region": {}
+  },
+  "Africa": {
+    "By Material Type": {},
+    "By Product Category": {},
+    "By Installation Method": {},
+    "By End Use": {
+      "Commercial": {
+        "Hospitality": {},
+        "Healthcare": {},
+        "Corporate Offices": {},
+        "Recreational & Fitness": {},
+        "Other (Public Infrastructure, etc.)": {}
+      }
+    },
+    "By Price Positioning": {},
+    "By Distribution Channel": {
+      "Offline": {
+        "Distributors & Wholesalers": {},
+        "Retail Store": {
+          "Home Improvement Stores": {},
+          "Specialty Bathroom & Sanitaryware Stores": {},
+          "Building Material Stores": {},
+          "Others (Hardware & Renovation Stores, etc.)": {}
+        }
+      },
+      "Online": {
+        "Third-Party Company E-Commerce platforms": {},
+        "Company Own Website": {}
+      }
+    },
+    "By Region": {}
+  }
+}
