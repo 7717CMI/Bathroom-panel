@@ -1731,8 +1731,8 @@ export function prepareIntelligentMultiLevelData(
       const regionalGeographies = ['North America', 'Europe', 'Asia Pacific', 'Latin America', 'Middle East', 'Africa', 'Global']
 
       // Check if selected segments are geography names or country/segment names
-      const selectedAreGeographies = selectedLevel1Segments.some(seg => regionalGeographies.includes(seg))
-      const selectedAreSegments = selectedLevel1Segments.some(seg => !regionalGeographies.includes(seg))
+      const selectedAreGeographies = selectedLevel1Segments.some((seg: string) => regionalGeographies.includes(seg))
+      const selectedAreSegments = selectedLevel1Segments.some((seg: string) => !regionalGeographies.includes(seg))
 
       if (selectedAreGeographies && !selectedAreSegments) {
         // All selections are geography names (North America, Europe, etc.)
